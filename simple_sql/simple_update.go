@@ -10,6 +10,7 @@ func UpdateTask(
 	ctx context.Context,
 	conn *pgx.Conn,
 	task TaskModel,
+	
 ) error {
 	sqlQuery := `
 	UPDATE tasks
